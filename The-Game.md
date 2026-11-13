@@ -4,7 +4,7 @@ Gunther is one of the last Thesmosians able to wield Stasigraphy. He is on the r
 
 The full prologue is planned as a tutorial battle against a mysterious woman, a town (accept the job, spend the upfront payment) and the forest with the bandit camp and a boss. **The playable demo covers the first part only** (see below)
 
-## The demo
+# The demo
 **What you can play today:**
 1. **Main menu**: title screen, then *New game* / *Load* / *Quit*
 2. **Intro dialogue** with Gunther on the road; a hooded assassin attacks
