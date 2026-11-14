@@ -31,25 +31,33 @@ Gunther's skills cost **AP**.
 - AP is reset at the start of every battle (Gunther starts each battle with 3 of a maximum of 9)
 
 ## Ink
-Using Stasigraphy fills **Gunther's Ink gauge** (+1 per hit by default, maximum 20). Max Ink increases by 2 every 10 levels (10, 20, 30, 40, 50, 60). Ink is the fuel of his strongest attack.
+Ink is a second gauge that only Gunther has. Each hit give +1 Ink, except for abilities that drain the gauge. It starts at 0 in every battle and its capacity is 8. Max Ink increases by 2 every 10 levels (Max Level: 60). Ink is the fuel of his strongest attack.
 
 | Skill | Cost | What it does |
 |---|---|---|
 | Basic attack | free | one normal hit with the weapon; gives AP (and Ink) |
 | **Cuts for Ink** | 3 AP | three hits (light, light, normal) on one enemy; +1 Ink per hit |
 | **Stasigraphic Fury** | 4 AP, at least 4 Ink | four hits (3 light + 1 normal); damage bonus `1 + ink/10`; drains the Ink |
-| **Thirst for Ink** | 1 AP | sets Gunther's HP to 1 and refills AP and Ink (high risk, high reward) |
+| **Thirst for Ink** | 1 AP | sets Gunther's HP to 1 and refills AP and Ink |
 
 ## Reacting to attacks
 When an enemy attacks, each hit has a wind-up. The player presses 'E' to **parry** or 'Q' to **dodge** in the right moment (see **WHAT I WILL DO FOR THE REACTION AND STUFF**):
-- A **parry** only works in a tight window. It avoids the hit and gives AP for each hit parried. If *every* hit of an attack is parried, the defender performs a **counter**, which is a free HEAVY hit on the enemy that gives +1 AP (and +1 INK to Gunther)
-- A **dodge** has a more generous window. It avoids the hit but does not give the counter
+- A **parry (E)** only works in a tight window. It avoids the hit and gives AP for each hit parried. If *every* hit of an attack is parried, the defender performs a **counter**, which is a free HEAVY hit on the enemy that gives +1 AP (and +1 INK to Gunther)
+- A **dodge (Q)** has a more generous window. It avoids the hit but does not give the counter
 - Some hits accept only a parry
 
 Pressing keys at random is punished: a key that counted for nothing locks the keys for a short penalty window
 
 ## Damage in short
-`Power = weapon base damage × (1 + strength/10 + weapon scaling) × strike weight × dynamic bonus`, then critical hits (luck) and the defense of the target reduce or raise it. See **WHAT WILL BE WRITTEN FOR ALL THE COMBAT**.
+`Power = weapon base damage × (1 + strength/10 + weapon scaling) × strike weight × dynamic bonus`, then critical hits (luck) and the defense of the target reduce or raise it.
+
+* *Weapon scaling* is the sum of the stats the weapon scales with, each one multiplied by its grade (S 1.75, A 1.2, B 1.0, C 0.75, D 0.5). Gunther's sword Thesmosia has 32 damage and scales with agility at grade D, for example
+* *Strike weight* is light 0.75, normal 1, heavy 1.5 or extreme 2
+* *Bonus* is 1 unless the skill says otherwise (the Ink bonus of Stasigraphic Fury)
+* Every strike rolls its own **critical hit**. The chance is 0.5/60 per point of luck, up to 50%, and a crit doubles the power
+* The defense of the target lets through `30 / (30 + defense)` of the damage, rounded down, with a minimum of 1.
+
+See **WHAT WILL BE WRITTEN FOR ALL THE COMBAT**
 
 ## Winning and losing
 - **Victory**: the XP of all enemies is shared among the party (see **STATSTATSTAT**)
