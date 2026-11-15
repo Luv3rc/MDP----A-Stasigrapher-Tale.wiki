@@ -13,8 +13,8 @@ You play **Gunther**, one of the last Thesmosians able to wield *Stasigraphy*. C
 
 | If you want to know... | Read |
 |---|---|
-| What the game is and what the demo contains | [The Game](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/The-Game) |
-| How the code is organised | [Architecture](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Architecture) |
+| What the game is and what  you can play | [Features](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Features) |
+
 ## Run it
 Requirements: **Java 25**. Gradle is downloaded by the wrapper.
 ```
