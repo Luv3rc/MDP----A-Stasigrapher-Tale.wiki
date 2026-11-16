@@ -2,3 +2,4 @@
 * **[Home](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Home)**
 * **[Features](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Features)**
 * **[Architecture and Responsibilities](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Architecture)**
+* **[Class Reference](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Class-Reference)**
