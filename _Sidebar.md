@@ -1,3 +1,4 @@
 # Requiem of a Savior: Tale of a Stasigrapher
 * **[Home](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Home)**
 * **[Features](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Features)**
+* **[Architecture and Responsibilities](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Architecture)**
