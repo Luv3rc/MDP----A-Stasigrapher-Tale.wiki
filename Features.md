@@ -1,4 +1,4 @@
-This page describes what the game does, from the point of view of the player. The code behind each feature is in **ARCHITECTURE PAGE** and **CLASS PAGE**.
+This page describes what the game does, from the point of view of the player. The code behind each feature is in [Architecture and Responsabilities](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Architecture) and [Class Reference](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Class-Reference).
 
 # Story
 Gunther is one of the last Thesmosians able to wield Stasigraphy. He is on the run from the Elemental Church--Ruler of the World--and takes mercenary jobs to make ends meet.
