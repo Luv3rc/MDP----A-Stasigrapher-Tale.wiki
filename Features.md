@@ -14,27 +14,26 @@ The full prologue is planned as a tutorial battle against a mysterious woman, a 
 
 "Press any button" opens the menu with *New game*, *Load* and *Quit*. *Load* is greyed out when there is no save. *New game* asks for confirmation if a save exists, because the autosave would be overwritten, and *Quit* asks for confirmation too
 
-**TITLE IMAGE**
-
-*The title screen. Any key goes on to the menu.*
-
-**MAIN MENU IMAGE**
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/7bf835e1-92ac-469c-8c37-66698c3225d6" />
 
 *The main menu with its three options.*
 
 ## Intro dialogue
 Gunther is exhausted on the road, notices he is being followed, and a hooded figure with two daggers jumps out. Dialogues show the lines in a framed box with the name of the speaker. A line with no speaker is narration, and in some dialogues a second character stands in front of Gunther
 
-**DIALOGUE IMAGE**
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/aed2e087-b224-4277-9951-c5ec6f30e9ca" />
+
 *A dialogue. (the sprites are placeholders, since I'm not skilled enough to do them by myself)*
 
 ## Tutorial battle
 The first fight is against the assassin, who is shown as "???". It teaches the combat described in the next section.
 
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/cdcf9270-11c3-47b4-b9cd-6361f22b3959" />
+
 ## Victory screen
 When the party wins, the screen shows VICTORY and a panel for each member: his level, the XP bar with the XP of the battle, a "Level Up!" if the level went up, his stats as bars and the points he has to spend.
 
-**VICTORY IMAGE**
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/2043665a-b56a-4308-944e-d7c9738e17cb" />
 
 ## Second dialogue
 The assassin falls to her knees, threatens Gunther and runs off toward the woods
@@ -42,7 +41,7 @@ The assassin falls to her knees, threatens Gunther and runs off toward the woods
 ## Defeat screen
 If the party loses, the screen fades to black and asks if you want to retry the battle. *Yes* repeats the same fight with the party as it was before it. *No* goes back to the last safe point, which for the tutorial is the start of the game.
 
-**DEFEAT IMAGE**
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/266bdd4a-4ce1-4b90-912f-8087efe41fbc" />
 
 ## Autosave and load
 The game saves by itself at every safe point (see **PERSISTENCE PAGE**), and *Load* in the menu continues from the last one.
@@ -83,7 +82,7 @@ Pressing keys at random is punished; a key that counted for nothing locks the ke
 
 **T** shows or hides a timing bar and **L** shows or hides the battle log. How the timing is judged is explained in **DESIGN DEC PAGE**.
 
-**SCREENSHOT**
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/2110dc95-041c-406e-a1c1-f43d889875d8" />
 
 ## Damage
 `Power = weapon base damage × (1 + strength/10 + weapon scaling) × strike weight × dynamic bonus`, then critical hits (luck) and the defense of the target reduce or raise it.
@@ -123,6 +122,6 @@ Enemies attack with sequences of hits, each with its own wind-up and the reactio
 # Inspirations
 Combat and menus are openly--and very, very obviously--inspired by *Clair Obscur: Expedition 33* (timed parries and dodges, the reward screen, group parrying, AP, the main menu). The story is original
 
-**EXP SCREENSHOT**
+<img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/ab84e4a0-f4e2-4330-b178-c3af10c3fe33" />
 
-*Screenshot of Clair Obscur: Expedition 33 (Sandfall Interactive)
+*Screenshot of Clair Obscur: Expedition 33 (Sandfall Interactive)*
