@@ -44,7 +44,7 @@ If the party loses, the screen fades to black and asks if you want to retry the 
 <img width="1920" alt="immagine" src="https://github.com/user-attachments/assets/266bdd4a-4ce1-4b90-912f-8087efe41fbc" />
 
 ## Autosave and load
-The game saves by itself at every safe point (see **PERSISTENCE PAGE**), and *Load* in the menu continues from the last one.
+The game saves by itself at every safe point (see [Data and Persistence](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Data-and-Persistence)), and *Load* in the menu continues from the last one.
 
 ## What comes after
 After the second dialogue the story has a trek through the forest and an end step. Their logic and data are written and tested, but they have no screen yet, so the game goes back to the main menu at that point (see **ROADMAP PAGE**)
@@ -73,7 +73,7 @@ Ink is a second gauge that only Gunther has. Each hit give +1 Ink, except for ab
 | **Thirst for Ink** | 1 AP | sets Gunther's HP to 1 and refills AP and Ink |
 
 ## Reacting to attacks
-When an enemy attacks, each hit has a wind-up. The player presses 'E' to **parry** or 'Q' to **dodge** in the right moment (see **WHAT I WILL DO FOR THE REACTION AND STUFF**):
+When an enemy attacks, each hit has a wind-up. The player presses 'E' to **parry** or 'Q' to **dodge** in the right moment:
 - A **parry (E)** only works in a tight window. It avoids the hit and gives AP for each hit parried. If *every* hit of an attack is parried, the defender performs a **counter**, which is a HEAVY hit on the enemy that gives +1 AP (and +1 INK to Gunther)
 - A **dodge (Q)** has a more generous window. It avoids the hit but does not give the counter
 - Some hits accept only a parry
