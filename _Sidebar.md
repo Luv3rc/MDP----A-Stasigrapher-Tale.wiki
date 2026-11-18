@@ -5,3 +5,4 @@
 * **[Class Reference](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Class-Reference)**
 * **[Data and Persistence](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Data-and-Persistence)**
 * **[Extending the Game](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Extending-the-Game)**
+* **[Design Decision](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Design-Decision)**
