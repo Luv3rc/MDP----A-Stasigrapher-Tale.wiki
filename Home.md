@@ -18,6 +18,8 @@ You play **Gunther**, one of the last Thesmosians able to wield *Stasigraphy*. C
 | what a class or an interface is for                             | [Class Reference](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Class-Reference)                   |
 | how the data is organised and how saving works                  | [Data and Persistence](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Data-and-Persistence)         |
 | how to add a skill, an enemy, a story step or another front-end | [Extending the Game](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Extending-the-Game)             |
+| why the code is designed this way (patterns, SOLID)             | [Design Decisions](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Design-Decisions)                 |
+| how it is tested                                                | [Testing](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Testing)                                   |
 
 ## Run it
 Requirements: **Java 25**. Gradle is downloaded by the wrapper.
