@@ -7,4 +7,5 @@
 * **[Extending the Game](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Extending-the-Game)**
 * **[Design Decision](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Design-Decision)**
 * **[Testing](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Testing)**
+* **[Use of AI Tools](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Use-of-AI-Tools)**
 * **[Roadmap and Known Limits](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Roadmap-and-Known-Limits)**
