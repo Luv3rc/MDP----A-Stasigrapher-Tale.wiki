@@ -20,6 +20,7 @@ You play **Gunther**, one of the last Thesmosians able to wield *Stasigraphy*. C
 | how to add a skill, an enemy, a story step or another front-end | [Extending the Game](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Extending-the-Game)             |
 | why the code is designed this way (patterns, SOLID)             | [Design Decisions](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Design-Decisions)                 |
 | how it is tested                                                | [Testing](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Testing)                                   |
+| what is missing and what comes next | [Roadmap and Known Limits](https://github.com/Luv3rc/MDP----A-Stasigrapher-Tale/wiki/Roadmap-and-Known-Limits) |
 
 ## Run it
 Requirements: **Java 25**. Gradle is downloaded by the wrapper.
